@@ -216,32 +216,4 @@ El analizador léxico se basa en un AFD con los siguientes estados:
 
 Ver la pestaña "Autómata" en la aplicación para visualización completa.
 
-## Presentación del Proyecto
 
-Para presentar este proyecto:
-
-1. **Demostración en vivo** - Usa la aplicación web
-2. **Explicación del autómata** - Muestra la pestaña "Autómata"
-3. **Código FLEX** - Muestra el archivo `.l` en la pestaña "FLEX"
-4. **Compilación nativa** - Demuestra la compilación con FLEX y GCC
-5. **Ejemplos de análisis** - Prueba diferentes códigos
-
-## Video Explicativo
-
-Para el video, cubre:
-
-1. **Introducción** - ¿Qué es un analizador léxico?
-2. **Demostración** - Uso de la interfaz web
-3. **Tokens** - Explicación de cada tipo de token
-4. **Autómata** - Visualización y explicación del AFD
-5. **FLEX** - Mostrar el archivo `.l` y su estructura
-6. **Compilación** - Demostrar compilación con FLEX nativo
-7. **Conclusión** - Importancia en compiladores
-
-## Autor
-
-Proyecto educativo para la materia de Compiladores
-
-## Licencia
-
-MIT
